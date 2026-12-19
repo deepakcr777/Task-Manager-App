@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Log in · Taskflow</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><script src="config.js"></script><script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script><script src="js/auth.js" defer></script></head>
+<body class="auth-page" data-page="login"><main class="auth-card glass"><div class="brand"><span class="logo"><i data-lucide="clipboard-check"></i></span>Taskflow</div>
+<h1>Welcome back</h1><p class="sub">Log in to pick up your tasks.</p>
+<div class="alert error" id="formAlert" role="alert" hidden></div>
+<form id="loginForm" novalidate>
+<div class="field"><label for="identifier">Email or username</label><input id="identifier" name="identifier" autocomplete="username" required><small class="err" data-for="identifier"></small></div>
+<div class="field"><label for="password">Password</label><div class="pw"><input id="password" name="password" type="password" autocomplete="current-password" required><button type="button" class="icon-btn toggle-pw" aria-label="Show password"><i data-lucide="eye"></i></button></div><small class="err" data-for="password"></small></div>
+<div class="row"><label class="check-row"><input type="checkbox" name="remember"> Keep me signed in for 30 days</label><a href="forgot-password.html">Forgot password?</a></div>
+<button class="btn primary block" type="submit">Log in</button></form>
+<p class="switch">New to Taskflow? <a href="register.html">Create an account</a></p></main></body></html>

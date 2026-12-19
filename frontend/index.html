@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Taskflow</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><script src="config.js"></script><script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script><script src="js/auth.js" defer></script><script src="js/tasks.js" defer></script><script src="js/dashboard.js" defer></script></head>
+<body data-page="app">
+<div class="loading-screen" id="boot"><i></i></div>
+<div class="shell">
+<aside class="sidebar" id="sidebar"><div class="brand"><span class="logo"><i data-lucide="clipboard-check"></i></span>Taskflow</div>
+<nav class="nav" aria-label="Main">
+<a href="#dashboard" data-view="dashboard"><i data-lucide="layout-dashboard"></i>Dashboard</a>
+<a href="#tasks" data-view="tasks"><i data-lucide="list-checks"></i>My tasks</a>
+<a href="#calendar" data-view="calendar"><i data-lucide="calendar-days"></i>Calendar</a>
+<a href="#analytics" data-view="analytics"><i data-lucide="activity"></i>Analytics</a>
+<a href="#profile" data-view="profile"><i data-lucide="user"></i>Profile</a>
+<a href="#settings" data-view="settings"><i data-lucide="settings"></i>Settings</a></nav>
+<div class="me"><span class="avatar" id="avatar"></span><div class="who"><b id="meName"></b><small id="meUser"></small></div><button class="icon-btn" id="logoutBtn" aria-label="Log out" title="Log out"><i data-lucide="log-out"></i></button></div>
+</aside><div class="scrim" id="scrim"></div>
+<main class="main"><header class="topbar"><button class="icon-btn" id="menuBtn" aria-label="Open menu"><i data-lucide="menu"></i></button><h1 id="viewTitle">Dashboard</h1><button class="btn primary" id="newTaskBtn"><i data-lucide="plus"></i>New task</button></header>
+<section id="view" aria-live="polite"></section></main></div>
+<dialog id="taskDialog"><form id="taskForm" novalidate><h2 id="dlgTitle">New task</h2><input type="hidden" id="tId">
+<div class="alert error" id="taskAlert" hidden role="alert"></div>
+<div class="field"><label for="tTitle">Title</label><input id="tTitle" maxlength="120" required><small class="err" data-for="title"></small></div>
+<div class="field"><label for="tDesc">Description</label><textarea id="tDesc" maxlength="2000"></textarea><small class="err" data-for="description"></small></div>
+<div class="two"><div class="field"><label for="tCat">Category</label><input id="tCat" list="catList" maxlength="40" placeholder="General"><datalist id="catList"></datalist><small class="err" data-for="category"></small></div>
+<div class="field"><label for="tPri">Priority</label><select id="tPri"><option value="low">Low</option><option value="medium" selected>Medium</option><option value="high">High</option></select></div></div>
+<div class="two"><div class="field"><label for="tDue">Due date</label><input id="tDue" type="date"><small class="err" data-for="dueDate"></small></div>
+<div class="field"><label for="tStatus">Status</label><select id="tStatus"><option value="pending">Pending</option><option value="completed">Completed</option></select></div></div>
+<div class="actions"><button type="button" class="btn" id="tCancel">Cancel</button><button type="submit" class="btn primary" id="tSave">Save task</button></div></form></dialog>
+<div id="toasts" role="status" aria-live="polite"></div></body></html>

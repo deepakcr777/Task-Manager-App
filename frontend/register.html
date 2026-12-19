@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Create account · Taskflow</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><script src="config.js"></script><script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script><script src="js/auth.js" defer></script></head>
+<body class="auth-page" data-page="register"><main class="auth-card glass"><div class="brand"><span class="logo"><i data-lucide="clipboard-check"></i></span>Taskflow</div>
+<h1>Create your account</h1><p class="sub">Free, and your tasks stay private to you.</p>
+<div class="alert error" id="formAlert" role="alert" hidden></div>
+<form id="registerForm" novalidate>
+<div class="field"><label for="fullName">Full name</label><input id="fullName" name="fullName" autocomplete="name" required><small class="err" data-for="fullName"></small></div>
+<div class="two"><div class="field"><label for="username">Username</label><input id="username" name="username" autocomplete="username" required><small class="err" data-for="username"></small></div>
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><small class="err" data-for="email"></small></div></div>
+<div class="field"><label for="password">Password</label><div class="pw"><input id="password" name="password" type="password" autocomplete="new-password" required><button type="button" class="icon-btn toggle-pw" aria-label="Show password"><i data-lucide="eye"></i></button></div>
+<div class="meter" id="meter"><i></i><i></i><i></i><i></i></div><div class="meter-label" id="meterLabel">Use 8+ characters with upper case, lower case and a number.</div><small class="err" data-for="password"></small></div>
+<div class="field"><label for="confirmPassword">Confirm password</label><div class="pw"><input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" required><button type="button" class="icon-btn toggle-pw" aria-label="Show password"><i data-lucide="eye"></i></button></div><small class="err" data-for="confirmPassword"></small></div>
+<div class="field"><label class="check-row"><input type="checkbox" name="terms"> I agree to the terms and conditions</label><small class="err" data-for="terms"></small></div>
+<button class="btn primary block" type="submit">Create account</button></form>
+<p class="switch">Already have an account? <a href="login.html">Log in</a></p></main></body></html>
